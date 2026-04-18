@@ -1,0 +1,13 @@
+# Node (React)
+node_modules/
+dist/
+build/
+
+# Java (Spring Boot)
+target/
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
